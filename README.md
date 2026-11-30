@@ -3,7 +3,10 @@
 
 # MPRAflow
 
-<code style="color: red"> **IMPORTANT NOTE: MPRAflow will not developed further! Please use [MPRAsnakeflow](https://github.com/kircherlab/MPRAsnakeflow) for a more advanced pipeline with lots of improvements and fixes.** </code>
+> [!IMPORTANT]
+> **MPRAflow is no longer supported and has been replaced by [MPRAsnakeflow](https://github.com/kircherlab/MPRAsnakeflow).** We are releasing this version because MPRAflow is still widely used, and it can contain bugs.
+>
+> All versions **<= v2.3.5** contain a bug that can lead to **incorrect counts** (replicate contamination). If you used an older version, please rerun your analysis with this release (v2.3.6) or, preferably, switch to MPRAsnakeflow. For details, see #87.
 
 
 
