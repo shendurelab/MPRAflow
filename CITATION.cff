@@ -3,7 +3,7 @@ message: "If you use this software, please cite it as below."
 authors:
 - family-names: Schubach
   given-names: Max
-orcid: https://orcid.org/0000-0002-2032-6679
+  orcid: https://orcid.org/0000-0002-2032-6679
 title:shendurelab/MPRAflow: v2.3.6
 version: v2.3.6
 date-released: 2026-11-30
