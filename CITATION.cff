@@ -1,9 +1,48 @@
-cff-version: 1.1.0
-message: "If you use this software, please cite it as below."
-authors:
-- family-names: Schubach
-  given-names: Max
-  orcid: https://orcid.org/0000-0002-2032-6679
-title:shendurelab/MPRAflow: v2.3.6
-version: v2.3.6
-date-released: 2026-11-30
+preferred-citation:
+  type: article
+  title: "lentiMPRA and MPRAflow for high-throughput functional characterization of gene regulatory elements"
+  journal: "Nature Protocols"
+  year: 2020
+  volume: 15
+  issue: 8
+  start: 2387
+  end: 2412
+  doi: "10.1038/s41596-020-0333-5"
+  authors:
+    - family-names: Gordon
+      given-names: M. Grace
+    - family-names: Inoue
+      given-names: Fumitaka
+    - family-names: Martin
+      given-names: Beth
+    - family-names: Schubach
+      given-names: Max
+      orcid: "https://orcid.org/0000-0002-2032-6679"
+    - family-names: Agarwal
+      given-names: Vikram
+    - family-names: Whalen
+      given-names: Sean
+    - family-names: Feng
+      given-names: Shiyun
+    - family-names: Zhao
+      given-names: Jingjing
+    - family-names: Ashuach
+      given-names: Tal
+    - family-names: Ziffra
+      given-names: Ryan
+    - family-names: Kreimer
+      given-names: Anat
+    - family-names: Georgakopoulos-Soares
+      given-names: Ilias
+    - family-names: Yosef
+      given-names: Nir
+    - family-names: Ye
+      given-names: Chun Jimmie
+    - family-names: Pollard
+      given-names: Katherine S.
+    - family-names: Shendure
+      given-names: Jay
+    - family-names: Kircher
+      given-names: Martin
+    - family-names: Ahituv
+      given-names: Nadav
