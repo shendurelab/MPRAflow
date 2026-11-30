@@ -1,5 +1,6 @@
 [![Nextflow](https://img.shields.io/badge/nextflow-%E2%89%A520.01-brightgreen.svg)](https://www.nextflow.io/)
 [![Documentation Status](https://readthedocs.org/projects/mpraflow/badge/?version=latest)](https://mpraflow.readthedocs.io/en/latest/?badge=latest)
+[![DOI](https://zenodo.org/badge/github/217576631.svg)](https://doi.org/10.5281/zenodo.24676977)
 
 # MPRAflow
 
