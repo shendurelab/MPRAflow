@@ -1,3 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "shendurelab/MPRAflow: v2.3.6"
+version: v2.3.6
+date-released: "2026-11-30"
+authors:
+  - family-names: Agarwal
+    given-names: Vikram
+  - family-names: Ashuach
+    given-names: Tal
+  - family-names: Gordon
+    given-names: M. Grace
+  - family-names: Kircher
+    given-names: Martin
+  - family-names: Schubach
+    given-names: Max
+    orcid: "https://orcid.org/0000-0002-2032-6679"
+  - family-names: Whalen
+    given-names: Sean
 preferred-citation:
   type: article
   title: "lentiMPRA and MPRAflow for high-throughput functional characterization of gene regulatory elements"
