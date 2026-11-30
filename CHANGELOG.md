@@ -1,5 +1,11 @@
 # MPRAflow Changelog
 
+## v2.3.6
+
+### count-nf
+
+* Fix replicate contamination bug by @saarantras in https://github.com/shendurelab/MPRAflow/pull/87
+
 ## v2.3.5
 
 ### count.nf
